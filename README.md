@@ -1,2 +1,5 @@
-# Coding
-Make a code that adds a button to homescreen and when it clicks the phone goes to dark mode
+#coding
+HAL_GPIO_WritePin(GPIOA,GPIO_PIN_10,GPIO_PIN_SET);
+HAL_Delay(300);
+HAL_GPIO_WritePin(GPIOA,GPIO_PIN_10,GPIO_PIN_RESET);
+HAL_Delay(300);
